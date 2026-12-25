@@ -107,29 +107,3 @@ currently_chasing: A great tech internship
 🏆 **Open Source:** 2 merged PRs in GirlScript Summer of Code.
 
 </div>
-
----
-
-## ✦ My GitHub activity
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4A1FF&icon_color=FF79C6&text_color=E6EDF3"/>
-
-<br/>
-
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=donut&hide_border=true&bg_color=0D1117&title_color=C4A1FF&text_color=E6EDF3"/>
-
-<br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D1117&ring=C4A1FF&fire=FF79C6&currStreakLabel=C4A1FF&sideLabels=E6EDF3&dates=888888"/>
-
-</div>
-
----
-
-## ✦ A little more motion
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/
