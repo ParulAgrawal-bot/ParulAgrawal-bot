@@ -1,35 +1,75 @@
-<!-- Profile README for your_username -->
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fc00ff,100:00dbde&height=200&section=header&text=Hi%20I'm%20ParulAgrawal!&fontSize=40&fontAlignY=40&desc=Welcome%20to%20my%20GitHub%20profile&descAlignY=60&descAlign=62" alt="header"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc8dd,50:cdb4db,100:a2d2ff&height=200&section=header&text=Hi%2C%20I'm%20Parul%20%E2%9C%BF&fontSize=48&fontColor=5a3d6b" width="100%" alt="Hi, I'm Parul" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=00dbde&center=true&vCenter=true&width=435&lines=Competitive+Programmer;Open+Source+Enthusiast;Lifelong+Learner;Problem+Solver" alt="Typing SVG" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fredoka&size=22&duration=3000&pause=800&color=E75A9B&center=true&vCenter=true&width=600&lines=Math+%26+Computing+student+%E2%99%A1;I+build+cute+and+useful+web+things;DSA+explorer+(%E3%81%A3%CB%98%CF%89%CB%98%CF%82)" alt="typing intro" />
 
----
-## 🚀 About Me
-def say_hi(self):
-    print("Thanks for visiting my profile! 🚀")
+**ʚ♡ɞ Third-year B.Tech, Mathematics & Computing @ MITS Gwalior ʚ♡ɞ**
 
-- 🎓 **Currently at:** Madhav Institute Of Technology And Science
-- 🌱 **Learning:** Data Structures, Algorithms, Competitive Programming, Full Stack Development
-- 🏆 **Competitive Programming Profiles:**
-  [![Codeforces](https://img.shields.io/badge/Codeforces-1f8acb?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/coder615)
-  [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/parul_agrawal)
-  [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Parul_Agrawal/)
-  [![GeeksforGeeks](https://img.shields.io/badge/GFG-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/agrawa8k6t/)
+</div>
 
 ---
 
-## 🛠️ Languages & Tools
+## 🌸 About me
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,js,html,css,git,github,vscode,react" />
-</p>
+```js
+const parul = {
+  role: "B.Tech student (Math & Computing)",
+  stack: ["React", "TypeScript", "Next.js"],
+  learning: ["DSA", "Operating Systems", "OOP in C++", "Low Level Design", "Competitive Programming", "Full Stack"],
+  lookingFor: "tech internships & junior engineering roles",
+  mood: "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧"
+};
+```
 
----
+## 🏆 Find me coding
+
+<div align="center">
+
+[![Codeforces](https://img.shields.io/badge/Codeforces-a2d2ff?style=for-the-badge&logo=codeforces&logoColor=333)](https://codeforces.com/profile/coder615)
+[![CodeChef](https://img.shields.io/badge/CodeChef-ffd6a5?style=for-the-badge&logo=codechef&logoColor=333)](https://www.codechef.com/users/parul_agrawal)
+[![LeetCode](https://img.shields.io/badge/LeetCode-fdffb6?style=for-the-badge&logo=leetcode&logoColor=333)](https://leetcode.com/u/Parul_Agrawal/)
+[![GeeksforGeeks](https://img.shields.io/badge/GFG-caffbf?style=for-the-badge&logo=geeksforgeeks&logoColor=333)](https://www.geeksforgeeks.org/user/agrawa8k6t/)
+
+</div>
+
+## 🍡 My toolbox
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,html,css,react,nextjs,nodejs,mongodb,git,github,vscode" alt="C++, Python, Java, JavaScript, TypeScript, HTML, CSS, React, Next.js, Node.js, MongoDB, Git, GitHub, VS Code" />
+
+</div>
+
+## 🎀 Things I've made
+
+| Project | What it is |
+|---|---|
+| 📚 [RAG Document Q&A](https://frontend-lklg7fqt0-parul-agrawals-projects-c7df4bca.vercel.app/) | Ask questions about documents. MERN, Atlas Vector Search, selectable chunking |
+| 🗳️ Voting System | Deployed Next.js app with Clerk auth |
+| 🏦 Banker's Algorithm Simulator | OS concepts in vanilla JS, deployed |
+
+## 🧁 Cooking in my lab
+
+- 🐉 **Habit Dungeon** (planned): a pixel RPG where real habits earn XP
+- 🧩 **LeetCode Visualizer** (planned): animated problems with gentle hints
+- 🕹️ **Retro Y2K portfolio**: pink windows and pixel vibes
+
+## 🌷 Little achievements
+
+- ✨ 2 merged pull requests through GirlScript Summer of Code
+- ✨ Solving problems on LeetCode, one pattern at a time
+
+<div align="center">
+
+### 💌 Thanks for stopping by!
+
+`(づ｡◕‿‿◕｡)づ`
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a2d2ff,50:cdb4db,100:ffc8dd&height=100&section=footer" width="100%" alt="" />
+
+</div>
+
 
 
 
