@@ -1,92 +1,63 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc8dd,50:cdb4db,100:a2d2ff&height=200&section=header&text=Hi%2C%20I'm%20Parul%20%E2%9C%BF&fontSize=48&fontColor=5a3d6b" width="100%" alt="Hi, I'm Parul" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0221,50:541388,100:2de2e6&height=220&text=PLAYER%3A%20PARUL&fontSize=52&fontColor=f6f740&desc=%E2%96%B6%20PRESS%20START&descAlignY=72" width="100%" alt="Player: Parul, press start" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fredoka&size=22&duration=3000&pause=800&color=E75A9B&center=true&vCenter=true&width=600&lines=Math+%26+Computing+student+%E2%99%A1;I+build+cute+and+useful+web+things;DSA+explorer+(%E3%81%A3%CB%98%CF%89%CB%98%CF%82)" alt="typing intro" />
-
-**ʚ♡ɞ Third-year B.Tech, Mathematics & Computing @ MITS Gwalior ʚ♡ɞ**
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=900&color=FF3864&center=true&vCenter=true&width=700&lines=LOADING+SKILLS...;CLASS%3A+MATH+%26+COMPUTING;QUEST%3A+LAND+A+TECH+INTERNSHIP" alt="loading text" />
 
 </div>
 
----
+## 👾 Character stats
 
-## 🌸 About me
-
-```js
-const parul = {
-  role: "B.Tech student (Math & Computing)",
-  stack: ["React", "TypeScript", "Next.js"],
-  learning: ["DSA", "Operating Systems", "OOP in C++", "Low Level Design", "Competitive Programming", "Full Stack"],
-  lookingFor: "tech internships & junior engineering roles",
-  mood: "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧"
-};
+```text
+╔══════════════════════════════════════════╗
+  NAME   : Parul Agrawal
+  GUILD  : MITS Gwalior
+  CLASS  : Math & Computing (3rd year)
+  WEAPON : C++ for DSA, React for the web
+  QUEST  : Tech internships
+╚══════════════════════════════════════════╝
 ```
 
-## 🏆 Find me coding
+## 🎒 Inventory
 
 <div align="center">
 
-[![Codeforces](https://img.shields.io/badge/Codeforces-a2d2ff?style=for-the-badge&logo=codeforces&logoColor=333)](https://codeforces.com/profile/coder615)
-[![CodeChef](https://img.shields.io/badge/CodeChef-ffd6a5?style=for-the-badge&logo=codechef&logoColor=333)](https://www.codechef.com/users/parul_agrawal)
-[![LeetCode](https://img.shields.io/badge/LeetCode-fdffb6?style=for-the-badge&logo=leetcode&logoColor=333)](https://leetcode.com/u/Parul_Agrawal/)
-[![GeeksforGeeks](https://img.shields.io/badge/GFG-caffbf?style=for-the-badge&logo=geeksforgeeks&logoColor=333)](https://www.geeksforgeeks.org/user/agrawa8k6t/)
+<img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,html,css,react,nextjs,nodejs,mongodb,git,github,vscode&perline=7&theme=dark" alt="C++, Python, Java, JavaScript, TypeScript, HTML, CSS, React, Next.js, Node.js, MongoDB, Git, GitHub, VS Code" />
 
 </div>
 
-## 🍡 My toolbox
+## 🗺️ Quest log
+
+| Status | Quest | Loot |
+|:---:|---|---|
+| ✅ | **Voting System** | Next.js + Clerk auth, deployed |
+| ✅ | **Banker's Algorithm Simulator** | Vanilla JS, deployed |
+| 🟡 | [**RAG Document Q&A**](https://frontend-lklg7fqt0-parul-agrawals-projects-c7df4bca.vercel.app/) | MERN + Atlas Vector Search |
+| 🟡 | **Retro Y2K Portfolio** | Pixel windows, vaporwave grid |
+| 🔒 | **Habit Dungeon** | Real habits earn XP |
+| 🔒 | **LeetCode Visualizer** | Animated problems and hints |
+
+## ⚔️ Battle arenas
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,html,css,react,nextjs,nodejs,mongodb,git,github,vscode" alt="C++, Python, Java, JavaScript, TypeScript, HTML, CSS, React, Next.js, Node.js, MongoDB, Git, GitHub, VS Code" />
+[![LeetCode](https://img.shields.io/badge/LeetCode-0d0221?style=for-the-badge&logo=leetcode&logoColor=f6f740)](https://leetcode.com/u/Parul_Agrawal/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-0d0221?style=for-the-badge&logo=codeforces&logoColor=2de2e6)](https://codeforces.com/profile/coder615)
+[![CodeChef](https://img.shields.io/badge/CodeChef-0d0221?style=for-the-badge&logo=codechef&logoColor=ff3864)](https://www.codechef.com/users/parul_agrawal)
+[![GeeksforGeeks](https://img.shields.io/badge/GFG-0d0221?style=for-the-badge&logo=geeksforgeeks&logoColor=39ff14)](https://www.geeksforgeeks.org/user/agrawa8k6t/)
 
 </div>
 
-## 🎀 Things I've made
+## 🏅 Achievements unlocked
 
-| Project | What it is |
-|---|---|
-| 📚 [RAG Document Q&A](https://frontend-lklg7fqt0-parul-agrawals-projects-c7df4bca.vercel.app/) | Ask questions about documents. MERN, Atlas Vector Search, selectable chunking |
-| 🗳️ Voting System | Deployed Next.js app with Clerk auth |
-| 🏦 Banker's Algorithm Simulator | OS concepts in vanilla JS, deployed |
-
-## 🧁 Cooking in my lab
-
-- 🐉 **Habit Dungeon** (planned): a pixel RPG where real habits earn XP
-- 🧩 **LeetCode Visualizer** (planned): animated problems with gentle hints
-- 🕹️ **Retro Y2K portfolio**: pink windows and pixel vibes
-
-## 🌷 Little achievements
-
-- ✨ 2 merged pull requests through GirlScript Summer of Code
-- ✨ Solving problems on LeetCode, one pattern at a time
+- 🏆 **Open Source Adventurer:** 2 merged PRs in GirlScript Summer of Code
 
 <div align="center">
 
-### 💌 Thanks for stopping by!
+**`GAME SAVED 💾 thanks for visiting!`**
 
-`(づ｡◕‿‿◕｡)づ`
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a2d2ff,50:cdb4db,100:ffc8dd&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2de2e6,50:541388,100:0d0221&height=100&section=footer" width="100%" alt="" />
 
 </div>
 
-
-
-
-
-
-
-<!--
-**ParulAgrawal-bot/ParulAgrawal-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
